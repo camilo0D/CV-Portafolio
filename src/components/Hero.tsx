@@ -13,7 +13,7 @@ export default function Hero() {
           <div className="actions">
             <a className="btn btn-main" href="#proyectos">Ver proyectos</a>
             <a className="btn" href="#contacto">Contactarme</a>
-            <a className="btn" href="https://github.com/camilo0D" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a className="btn" href="/descargas/Hoja_de_vida_Juan_Camilo_Escobar.pdf" download>Descargar hoja de vida</a>
           </div>
         </div>
         <img src="/images/juan-camilo.webp" width="720" height="900" alt="Juan Camilo Escobar Córdoba" />

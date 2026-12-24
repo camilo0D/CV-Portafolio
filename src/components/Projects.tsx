@@ -56,7 +56,6 @@ export default function Projects() {
               <p className="tech">React, TypeScript, Tailwind CSS y Leaflet</p>
               <div className="actions">
                 <a className="btn btn-food" href="https://foodmap.ds2.eleueleo.com/" {...ext}>Abrir la web</a>
-                <a className="btn" href="https://github.com/camilo0D/FoodMap-Interfaces" {...ext}>Contenido y accesibilidad</a>
               </div>
             </div>
             <img className="food-shot" src="/images/foodmap-web.webp" width="1400" height="771" loading="lazy" alt="Página de inicio de la versión web de FoodMap" />
@@ -71,8 +70,7 @@ export default function Projects() {
               </p>
               <p className="tech">React Native, Expo, TypeScript, MapLibre y Zod</p>
               <div className="actions">
-                <a className="btn btn-food" href="https://github.com/camilo0D/FoodMap-Mobile" {...ext}>Código en GitHub</a>
-                <a className="btn" href="https://foodmap-docs-production.up.railway.app" {...ext}>Documentación</a>
+                <a className="btn btn-food" href="/descargas/FoodMap_Informe_tecnico.pdf" download>Descargar informe técnico</a>
               </div>
             </div>
             <div className="phones">

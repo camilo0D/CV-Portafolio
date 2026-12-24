@@ -12,7 +12,7 @@ export default function Contact() {
         <div className="actions">
           <a className="btn" href="tel:+573153119362">315 311 9362</a>
           <a className="btn" href="https://www.linkedin.com/in/camilo-ec-546363300/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a className="btn" href="https://github.com/camilo0D" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a className="btn" href="/descargas/Hoja_de_vida_Juan_Camilo_Escobar.pdf" download>Descargar hoja de vida</a>
         </div>
       </div>
     </section>
